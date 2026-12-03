@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Seller Dashboard v2.0 — PaDi DS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* PaDi DS v3.0 — semantic tokens (mode PaDi) */
+  --color-text-primary:#444B55;
+  --color-text-secondary:#686E76;
+  --color-text-placeholder:#B1B4B8;
+  --color-text-inactive:#8C9197;
+  --color-text-white:#FFFFFF;
+  --color-text-hyperlink:#009EA9;
+  --color-bg-primary:#FFFFFF;
+  --color-bg-secondary:#F9FAFA;
+  --color-bg-inactive:#EFF0F1;
+  --color-bg-page:#FAFBFF;
+  --color-bg-blackout:#363C44;
+  --color-border-primary:#D5D7D9;
+  --color-border-dark:#B1B4B8;
+  --color-border-subtle:#DEE3ED;
+  --color-icon-default:#444B55;
+  --color-icon-active:#009EA9;
+  --color-icon-disabled:#D5D7D9;
+  --color-status-error:#EE3124;
+  --color-status-warning:#F7931E;
+  --color-status-success:#25974C;
+  --color-status-info:#3366FF;
+  --color-brand:#009EA9;
+  /* spacing / radius primitives */
+  --space-2:2px;--space-4:4px;--space-8:8px;--space-12:12px;--space-16:16px;
+  --space-20:20px;--space-24:24px;--space-32:32px;--space-48:48px;
+  --radius-4:4px;--radius-8:8px;--radius-12:12px;--radius-16:16px;--radius-full:999px;
+  --elevation-1:0 1px 2px rgba(54,60,68,.06),0 1px 3px rgba(54,60,68,.08);
+  --elevation-2:0 2px 6px rgba(54,60,68,.08),0 8px 24px rgba(54,60,68,.08);
+  /* text styles */
+  --h1:700 34px/48px Ubuntu,system-ui,sans-serif;
+  --h3:700 24px/36px Ubuntu,system-ui,sans-serif;
+  --h6:700 18px/26px Ubuntu,system-ui,sans-serif;
+  --body-lg:400 16px/24px Ubuntu,system-ui,sans-serif;
+  --body-lg-semibold:500 16px/24px Ubuntu,system-ui,sans-serif;
+  --body-sm:400 14px/21px Ubuntu,system-ui,sans-serif;
+  --body-sm-semibold:500 14px/21px Ubuntu,system-ui,sans-serif;
+  --caption-lg:400 12px/18px Ubuntu,system-ui,sans-serif;
+  --caption-lg-semibold:500 12px/18px Ubuntu,system-ui,sans-serif;
+  --caption-sm:400 10px/15px Ubuntu,system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:Ubuntu,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--color-bg-page);
+  color:var(--color-text-primary);
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--color-text-hyperlink);text-decoration:none}
+img{display:block;max-width:100%}
+.shell{min-height:100vh;display:flex;flex-direction:column;background:var(--color-bg-page)}
+
+/* ---------- Header ---------- */
+.hdr{height:73px;background:var(--color-bg-primary);border-bottom:1px solid #EBEBED;position:sticky;top:0;z-index:60}
+.hdr__inner{height:72px;padding:0 22px;display:flex;align-items:center;gap:32px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand__logo{height:44px;width:auto;display:block}
+.brand__mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(140deg,#0F45C2 30%,#3369DC);display:grid;place-items:center;color:#fff;font:700 19px/1 Ubuntu;letter-spacing:-.5px}
+.brand__word{display:flex;flex-direction:column;line-height:1}
+.brand__word b{font:700 19px/1 Ubuntu;color:#1B2A5B;letter-spacing:-.4px}
+.brand__word span{font:400 9px/1.4 Ubuntu;letter-spacing:2.6px;color:#7C86A3;margin-top:3px;text-transform:uppercase}
+.brand__sub{font:400 8px/1 Ubuntu;letter-spacing:2.2px;color:#B1B4B8;margin-top:2px}
+.hdr__spacer{flex:1}
+.hdr__right{display:flex;align-items:center;gap:24px}
+.btn-outline{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 16px;border:1px solid var(--color-brand);border-radius:var(--radius-4);color:var(--color-brand);font:500 12px/18px Ubuntu;background:#fff;white-space:nowrap;transition:background .15s}
+.btn-outline:hover{background:#F1FAFB}
+.iconbtn{position:relative;width:32px;height:32px;border-radius:var(--radius-4);display:grid;place-items:center;background:#fff;transition:background .15s}
+.iconbtn:hover{background:var(--color-bg-secondary)}
+.iconbtn svg{width:24px;height:24px;stroke:var(--color-text-secondary);fill:none}
+.iconbtn__badge{position:absolute;top:-4px;right:-6px;min-width:18px;height:15px;padding:0 5px;border-radius:24px;border:1.5px solid #fff;background:var(--color-status-error);color:#fff;font:500 10px/12px Ubuntu;display:grid;place-items:center}
+.hdr__sep{width:1px;height:24px;background:#9FA7BC}
+.avatar{width:36px;height:36px;border-radius:50%;overflow:hidden;border:1px solid var(--color-border-primary);background:#F2F2F2}
+.avatar img{width:100%;height:100%;object-fit:cover}

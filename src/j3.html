@@ -1,0 +1,47 @@
+<script>
+(function(){
+  var svg=document.getElementById('chart'); if(!svg) return;
+  var plot=document.getElementById('plot'), tip=document.getElementById('ctip');
+  var xh=document.getElementById('xh'), hot=document.getElementById('hot');
+  var pa=document.getElementById('pa'), pb=document.getElementById('pb');
+  var days=['1 Jan 2026','2 Jan 2026','3 Jan 2026','4 Jan 2026','5 Jan 2026','6 Jan 2026','7 Jan 2026','8 Jan 2026'];
+  var A=[182,246,214,318,262,432,386,540];
+  var B=[96,142,158,126,204,182,246,268];
+  var W=700,H=196,ymax=700;
+  var fx=function(i){return i*W/7;};
+  var fy=function(v){return H-(v/ymax)*H;};
+  var rp=function(v){return 'Rp '+v.toLocaleString('id-ID')+' jt';};
+  var dA=pa.children, dB=pb.children;
+
+  function show(i){
+    var x=fx(i);
+    xh.setAttribute('x1',x); xh.setAttribute('x2',x); xh.setAttribute('opacity','1');
+    hot.setAttribute('transform','translate('+x+',0)'); hot.setAttribute('opacity','1');
+    pa.setAttribute('opacity','1'); pb.setAttribute('opacity','1');
+    for(var k=0;k<dA.length;k++){dA[k].setAttribute('opacity',k===i?'1':'0');dB[k].setAttribute('opacity',k===i?'1':'0');}
+    document.getElementById('ctip-d').textContent=days[i];
+    document.getElementById('ctip-a').textContent=rp(A[i]);
+    document.getElementById('ctip-b').textContent=rp(B[i]);
+    var sr=svg.getBoundingClientRect(), pr=plot.getBoundingClientRect();
+    var scale=sr.width/(W+76);
+    var left=(sr.left-pr.left)+(x+52)*scale;
+    var top=(sr.top-pr.top)+(fy(Math.max(A[i],B[i]))+14)*scale;
+    tip.style.left=left+'px';
+    tip.style.top=(top-12)+'px';
+    tip.classList.add('is-on');
+  }
+  function hide(){
+    xh.setAttribute('opacity','0'); hot.setAttribute('opacity','0');
+    pa.setAttribute('opacity','0'); pb.setAttribute('opacity','0');
+    tip.classList.remove('is-on');
+  }
+  svg.addEventListener('mousemove',function(e){
+    var r=svg.getBoundingClientRect();
+    var local=(e.clientX-r.left)*((W+76)/r.width)-52;
+    var i=Math.round(local/(W/7));
+    if(i<0)i=0; if(i>7)i=7;
+    show(i);
+  });
+  svg.addEventListener('mouseleave',hide);
+})();
+</script>

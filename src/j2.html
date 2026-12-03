@@ -1,0 +1,43 @@
+<script>
+// ---- Pendapatan Produk
+document.getElementById('rt-prod').innerHTML = PRODUCTS.map(p=>`
+  <div class="rt-prod">
+    <div class="rt-prod__ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 5v8l-9 5-9-5V8z" stroke-linejoin="round"/></svg></div>
+    <div class="rt-prod__body">
+      <div class="rt-prod__name">${p.n}</div>
+      <div class="rt-prod__stats"><span>${p.t} terjual</span><i></i><span>${p.d} dicari</span><i></i><span>${p.s} dilihat</span></div>
+    </div>
+    <div class="rt-money"><small>Total pendapatan</small><b>${p.p}</b></div>
+  </div>`).join('');
+
+// ---- Sumber Pengunjung
+const total=SOURCES.reduce((a,b)=>a+b.v,0);
+document.getElementById('rt-src').innerHTML = SOURCES.map(s=>`
+  <div class="rt-src__row">
+    <div class="rt-src__top"><span>${s.n}</span><b style="font-weight:500">${s.v.toLocaleString('id-ID')} (${Math.round(s.v/total*100)}%)</b></div>
+    <div class="rt-src__bar"><i style="width:${Math.round(s.v/total*100)}%;background:${s.c}"></i></div>
+  </div>`).join('');
+
+// ---- Repeat Order
+document.getElementById('ro-list').innerHTML = REPEAT.map(r=>`
+  <div class="ro">
+    <div class="ro__thumb"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" stroke-linejoin="round"/><path d="M9 12h6M9 16h4"/></svg></div>
+    <div class="ro__body">
+      <div class="ro__name">${r.n}</div>
+      <div class="ro__meta"><span>${r.c}</span><i></i><span>${r.d}</span></div>
+      <div class="ro__pot"><span>Potensi :</span><b>${r.p}</b></div>
+    </div>
+    <button class="btn-sm">Kirim Penawaran</button>
+  </div>`).join('');
+
+// ---- Tender
+document.getElementById('tender-list').innerHTML = TENDERS.map(t=>`
+  <div class="tender">
+    <div class="tender__body">
+      <div class="tender__name">${t.n}</div>
+      <div class="tender__meta"><span>${t.d}</span><i></i><span>${t.c}</span></div>
+    </div>
+    <div class="tender__price"><small>Harga</small><b>${t.p}</b></div>
+    <button class="btn-sm">Ikuti Tender</button>
+  </div>`).join('');
+</script>

@@ -1,0 +1,53 @@
+
+/* ---------- Info center / IndiBiz / right rail ---------- */
+.infocard{position:relative;display:flex;align-items:center;gap:16px;padding:16px;border:1px solid var(--color-border-primary);border-radius:var(--radius-8);background:#fff;overflow:hidden}
+.infocard__glow{position:absolute;left:-14px;top:-10px;width:124px;height:128px;border-radius:0 60% 60% 0;background:linear-gradient(120deg,#8CD1DE,#A8E2E9);opacity:.55;filter:blur(.5px)}
+.infocard__ico{position:relative;z-index:1;width:60px;height:60px;flex:0 0 60px;display:grid;place-items:center;border-radius:50%;background:#fff}
+.infocard__ico svg{width:34px;height:34px;stroke:var(--color-icon-active);fill:none;stroke-width:1.6}
+.infocard__body{position:relative;z-index:1;flex:1;min-width:0}
+.infocard__body h3{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0 0 4px}
+.infocard__body p{font:var(--body-sm);color:var(--color-text-secondary);margin:0}
+.btn-primary{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--radius-4);background:var(--color-brand);color:#fff;font:500 14px/21px Ubuntu;white-space:nowrap;transition:background .15s}
+.btn-primary:hover{background:#008D97}
+.infocard--biz .infocard__ico{width:60px;flex:0 0 60px;border-radius:var(--radius-8);background:#F6F9FC;border:1px solid var(--color-border-primary);overflow:hidden}
+.infocard--biz .infocard__ico img{width:100%;height:100%;object-fit:cover}
+.infocard--biz .infocard__body h3{font:700 16px/24px Ubuntu}
+.infocard__chev{width:24px;height:24px;stroke:var(--color-icon-default);fill:none;stroke-width:1.8}
+
+/* right rail */
+.rail{width:311px;flex:0 0 311px;background:#fff;align-self:stretch;border-left:1px solid #F0F1F3}
+.rail__block + .rail__block{margin-top:32px}
+.rail__head{position:relative;display:flex;align-items:center;gap:8px;height:45px;padding:0 12px;color:#fff;overflow:hidden}
+.rail__head--info{background:var(--color-status-info)}
+.rail__head--promo{background:var(--color-status-success)}
+.rail__head svg{width:16px;height:18px;flex:0 0 16px;fill:#F9A84A;stroke:#444B55;stroke-width:1.1}
+.rail__head h3{font:700 14px/21px Ubuntu;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail__head a{font:500 12px/18px Ubuntu;color:#fff;text-decoration:underline}
+.rail__head::after{content:"";position:absolute;right:-46px;top:-62px;width:147px;height:147px;border-radius:50%;background:rgba(255,255,255,.15)}
+.rail__body{padding:12px 4px 12px 12px;display:flex;flex-direction:column;gap:12px;
+  /* tinggi tetap = 2.5 kartu (122 + 12 + 160 + 12 + 80) + padding 24 */
+  max-height:410px;overflow-y:auto;overscroll-behavior:contain;
+  scrollbar-width:thin;scrollbar-color:#D3D6DB transparent;padding-right:6px}
+.rail__body::-webkit-scrollbar{width:6px}
+.rail__body::-webkit-scrollbar-thumb{background:#D3D6DB;border-radius:99px}
+.rail__body::-webkit-scrollbar-thumb:hover{background:#BFC3CA}
+.rail__body::-webkit-scrollbar-track{background:transparent}
+.nudge{background:var(--color-bg-page);border:1px solid var(--color-border-primary);border-radius:var(--radius-8);padding:16px;display:flex;flex-direction:column;gap:10px}
+.nudge__top{display:flex;gap:10px}
+.nudge__ico{width:16px;height:16px;flex:0 0 16px;border-radius:var(--radius-4);background:#DDF2E4;display:grid;place-items:center}
+.nudge__ico svg{width:12px;height:12px;stroke:var(--color-status-success);fill:none;stroke-width:1.8}
+.nudge p{font:var(--caption-lg);color:var(--color-text-secondary);margin:0;flex:1}
+.nudge__chips{display:flex;justify-content:flex-end;gap:10px}
+.chipf{display:inline-flex;align-items:center;height:24px;padding:0 12px;border-radius:var(--radius-4);font:var(--caption-lg-semibold);border:1px solid var(--color-border-primary);background:var(--color-bg-secondary);color:var(--color-text-secondary);cursor:pointer}
+.chipf--brand{background:var(--color-brand);border-color:var(--color-brand);color:#fff}
+.rail-level{display:flex;align-items:center;gap:4px;padding:8px 12px;background:#DDF2E4;border-radius:var(--radius-4)}
+.rail-level span{font:var(--caption-sm);color:var(--color-text-secondary);flex:1}
+.rail-promo{padding:16px 0 8px}
+.promo-strip{display:flex;gap:8px;padding:0 0 0 16px;position:relative}
+.promo-strip__img{width:230px;height:200px;flex:0 0 230px;border-radius:var(--radius-8);overflow:hidden;background:#FBCDD1}
+.promo-strip__img img{width:100%;height:100%;object-fit:cover}
+.promo-strip__arrow{position:absolute;right:12px;top:84px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.85);display:grid;place-items:center;box-shadow:var(--elevation-1);z-index:2}
+.promo-strip__arrow svg{width:14px;height:14px;stroke:var(--color-text-primary);fill:none;stroke-width:2}
+.promo-dots{display:flex;gap:4px;justify-content:center;padding:12px 0 0}
+.promo-dots i{width:6px;height:6px;border-radius:50%;background:var(--color-border-primary)}
+.promo-dots i.is-active{width:16px;border-radius:5px;background:var(--color-brand)}

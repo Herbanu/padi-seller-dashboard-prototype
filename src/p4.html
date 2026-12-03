@@ -1,0 +1,18 @@
+
+/* ---------- Cards / sections ---------- */
+.section{display:flex;flex-direction:column;gap:20px}
+.section__head{display:flex;align-items:flex-start;gap:10px}
+.section__titles{flex:1;min-width:0}
+.section__titles h2{font:var(--h6);color:var(--color-text-primary);margin:0}
+.section__titles p{font:var(--body-sm);color:var(--color-text-secondary);margin:0;max-width:560px}
+.filter{display:flex;align-items:center;gap:8px;height:36px;min-width:230px;padding:0 16px;border:1px solid var(--color-border-subtle);border-radius:var(--radius-4);background:#fff;font:var(--caption-lg-semibold);color:var(--color-text-primary)}
+.filter svg{width:16px;height:16px;stroke:var(--color-text-secondary);fill:none;stroke-width:1.6}
+.filter span{flex:1}
+.kpi-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kpi{display:flex;flex-direction:column;gap:8px;padding:16px;background:#fff;border:1px solid var(--color-border-primary);border-radius:var(--radius-8)}
+.kpi__label{display:flex;align-items:center;gap:4px;font:var(--body-sm-semibold);color:var(--color-text-secondary)}
+.kpi__label svg{width:12px;height:12px;stroke:var(--color-text-secondary);fill:none;stroke-width:1.5}
+.kpi__value{font:700 22px/32px Ubuntu;color:var(--color-text-primary);letter-spacing:-.2px}
+.kpi__delta{display:flex;align-items:center;gap:4px;font:var(--caption-lg);color:var(--color-text-secondary)}
+.kpi__delta svg{width:12px;height:12px;stroke:var(--color-status-success);fill:none;stroke-width:1.6}
+.kpi__delta b{font-weight:500;color:var(--color-status-success)}

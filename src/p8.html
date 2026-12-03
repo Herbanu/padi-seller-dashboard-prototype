@@ -1,0 +1,49 @@
+
+/* ---------- Responsive ---------- */
+@media (max-width:1400px){.rail{display:none}}
+@media (max-width:1100px){
+  .sidebar{display:none}
+  .action-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .banner__img--2{display:none}
+}
+@media (max-width:720px){
+  .hdr__right .btn-outline{display:none}
+  .action-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .banner{height:150px}
+  .row__right{display:none}
+  .chart-foot{flex-direction:column;gap:16px}
+  .chart-foot__col + .chart-foot__col{border-left:0;padding-left:8px;border-top:1px solid var(--color-border-subtle);padding-top:12px}
+  .content{padding:16px}
+  .card__titles p{display:none}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+<header class="hdr">
+  <div class="hdr__inner">
+    <div class="brand">
+      <img class="brand__logo" src="icons/logo padi new.svg" alt="PaDi UMKM" width="98" height="54"/>
+    </div>
+    <div class="hdr__spacer"></div>
+    <div class="hdr__right">
+      <button class="btn-outline">
+        <i class="fx fx-hdrleft" style="width:16px;height:16px"></i>
+        Belanja sebagai Pembeli
+        <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
+      </button>
+      <button class="iconbtn" aria-label="Notifikasi">
+        <i class="nico ic-std-notification" style="width:24px;height:24px;flex:0 0 24px"></i>
+        <i class="iconbtn__badge">3</i>
+      </button>
+      <button class="iconbtn" aria-label="Pesan">
+        <i class="nico ic-std-message-text" style="width:24px;height:24px;flex:0 0 24px"></i>
+        <i class="iconbtn__badge">2</i>
+      </button>
+      <div class="hdr__sep"></div>
+      <div class="avatar"><img src="{{avatar}}" alt="Profil"/></div>
+    </div>
+  </div>
+</header>

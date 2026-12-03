@@ -1,0 +1,33 @@
+
+/* ---------- Repeat order & tender ---------- */
+.ro-list{display:flex;flex-direction:column;padding:0 16px 8px}
+.ro{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--color-border-primary)}
+.ro:last-child{border-bottom:0}
+.ro__thumb{width:32px;height:32px;flex:0 0 32px;border-radius:var(--radius-4);border:1px solid var(--color-border-primary);background:#F7F9FB;display:grid;place-items:center}
+.ro__thumb svg{width:16px;height:16px;stroke:var(--color-icon-default);fill:none;stroke-width:1.6}
+.ro__body{flex:1;min-width:0}
+.ro__name{font:500 12px/18px Ubuntu;color:var(--color-text-primary)}
+.ro__meta{display:flex;align-items:center;gap:6px;margin-top:2px;font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.ro__meta i{width:3px;height:3px;border-radius:50%;background:#C7CBD1}
+.ro__pot{display:flex;align-items:baseline;gap:6px;margin-top:4px}
+.ro__pot span{font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.ro__pot b{font:500 12px/18px Ubuntu;color:var(--color-text-primary)}
+.btn-sm{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 16px;border:1px solid var(--color-brand);border-radius:var(--radius-4);background:#fff;color:var(--color-brand);font:500 12px/18px Ubuntu;white-space:nowrap;transition:background .15s}
+.btn-sm:hover{background:#F1FAFB}
+.tender{display:flex;align-items:center;gap:12px;padding:16px;border-bottom:1px solid var(--color-border-primary)}
+.tender:last-child{border-bottom:0}
+.tender__body{flex:1;min-width:0}
+.tender__name{font:500 14px/21px Ubuntu;color:var(--color-text-primary)}
+.tender__meta{display:flex;align-items:center;gap:6px;margin-top:4px;font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.tender__meta i{width:3px;height:3px;border-radius:50%;background:#C7CBD1}
+.tender__price{flex:0 0 215px;text-align:right}
+.tender__price small{display:block;font:400 10px/15px Ubuntu;color:var(--color-text-inactive)}
+.tender__price b{font:500 14px/21px Ubuntu;color:var(--color-text-primary)}
+/* info center bottom */
+.ic-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px}
+.ic-card{display:flex;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--color-border-primary);border-radius:var(--radius-8);background:linear-gradient(180deg,#FBFDFF,#fff)}
+.ic-card__ico{width:40px;height:40px;flex:0 0 40px;border-radius:var(--radius-full);background:#EAF6F8;display:grid;place-items:center}
+.ic-card__ico svg{width:22px;height:22px;stroke:var(--color-brand);fill:none;stroke-width:1.6}
+.ic-card h4{font:700 14px/21px Ubuntu;margin:0 0 4px;color:var(--color-text-primary)}
+.ic-card p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:0}
+.ic-card a{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font:500 12px/18px Ubuntu}

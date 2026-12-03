@@ -1,0 +1,29 @@
+
+/* ---------- Product / tender rows ---------- */
+.list{display:flex;flex-direction:column}
+.row{display:flex;align-items:center;gap:8px;padding:16px;border-bottom:1px solid var(--color-border-primary);transition:background .12s}
+.row:hover{background:#FCFDFE}
+.row:last-child{border-bottom:0}
+.row__thumb{width:40px;height:40px;flex:0 0 40px;border:1px solid var(--color-border-primary);border-radius:var(--radius-4);overflow:hidden;background:#F6F9FC}
+.row__thumb img{width:100%;height:100%;object-fit:cover}
+.row__main{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.row__name{font:var(--body-sm-semibold);color:var(--color-text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row__meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:var(--caption-lg);color:var(--color-text-inactive)}
+.row__metric{display:flex;align-items:center;gap:4px}
+.row__metric svg{width:16px;height:16px;stroke:var(--color-brand);fill:none;stroke-width:1.6}
+.row__metric--plain{color:var(--color-text-inactive)}
+.row__metric--plain svg{stroke:var(--color-text-inactive)}
+.row__dot{width:4px;color:var(--color-text-inactive);font:400 10px/15px Ubuntu}
+.row__right{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;gap:2px}
+.row__right small{font:var(--caption-lg);color:var(--color-text-inactive)}
+.row__right b{font:var(--body-sm-semibold);color:var(--color-text-primary)}
+.row__right--left{text-align:right}
+.row--tender .row__right{width:215px}
+.row__cta{flex:0 0 auto}
+.tabset{display:flex;padding:8px 0 0;gap:0}
+.tabset .tab{flex:1;min-width:0;font:500 14px/21px Ubuntu}
+.tabset .tab .badge-n{display:inline-grid;place-items:center;min-width:16px;height:16px;border-radius:var(--radius-full);background:var(--color-status-error);color:#fff;font:400 12px/14px Ubuntu;padding:0 4px}
+/* Product list has a nested price layout */
+.pcard-price{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:0 0 247px}
+.pcard-price small{font:var(--caption-lg);color:var(--color-text-inactive)}
+.pcard-price b{font:var(--body-sm-semibold);color:var(--color-text-primary)}

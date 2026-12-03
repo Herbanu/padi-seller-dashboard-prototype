@@ -1,0 +1,45 @@
+
+/* ---------- Chart card (Grafik Penjualan) ---------- */
+.card{background:#fff;border:1px solid var(--color-border-primary);border-radius:var(--radius-8);overflow:hidden}
+.card__head{position:relative;display:flex;align-items:center;gap:8px;padding:16px;overflow:hidden}
+.card__head--green{background:linear-gradient(100deg,#D2E9DA 0%,#EAF4EE 38%,#FFFFFF 100%)}
+.card__head--orange{background:linear-gradient(100deg,#FBE3C8 0%,#FDF0E0 38%,#FFFFFF 100%)}
+.card__head--blue{background:linear-gradient(100deg,#D5E0FB 0%,#E9EFFF 38%,#FFFFFF 100%)}
+.card__head--tosca{background:linear-gradient(100deg,#D3EDF1 0%,#EAF6F8 38%,#FFFFFF 100%)}
+.card__head::before,.card__head::after{content:"";position:absolute;border-radius:50%;background:currentColor;opacity:.14;pointer-events:none}
+.card__head::before{width:147px;height:147px;left:-50px;top:-68px}
+.card__head::after{width:85px;height:85px;left:-31px;top:-14px}
+.card__head--green{color:#1E793D}
+.card__head--orange{color:#B36A0F}
+.card__head--blue{color:#3366FF}
+.card__head--tosca{color:#26ADB6}
+.card__icon{position:relative;z-index:1;width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:var(--radius-8);background:#fff;box-shadow:0 1px 2px rgba(54,60,68,.06)}
+.card__icon svg{width:24px;height:24px;fill:none;stroke-width:1.7;stroke:currentColor}
+.card__titles{position:relative;z-index:1;flex:1;min-width:0}
+.card__titles h2{font:var(--h6);color:var(--color-text-primary);margin:0}
+.card__titles p{font:var(--body-sm);color:var(--color-text-secondary);margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card__head .card__titles h2{color:var(--color-text-primary)}
+.btn-ghost{position:relative;z-index:1;display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 16px;border:1px solid var(--color-text-primary);border-radius:var(--radius-4);background:#fff;font:500 12px/18px Ubuntu;color:var(--color-text-primary);white-space:nowrap}
+.btn-ghost:hover{background:var(--color-bg-secondary)}
+.btn-ghost svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.chartwrap{padding:20px 0}
+.chart-plot{position:relative;padding:0 26px 0 0}
+.chart-svg{display:block;width:100%;height:auto;overflow:visible}
+.grid-line{stroke:#DEE3ED;stroke-width:1}
+.axis-label{font:400 12px Ubuntu;fill:var(--color-text-primary)}
+.axis-label--sm{font:400 10px Ubuntu}
+.legend{display:flex;gap:16px;padding:0 20px;margin-top:24px}
+.legend__item{display:flex;align-items:center;gap:9px;font:var(--caption-lg);color:var(--color-text-secondary)}
+.legend__swatch{width:21px;height:8px;border-radius:2px}
+.chart-foot{display:flex;gap:12px;padding:20px 20px 0;border-top:1px solid var(--color-border-subtle);margin-top:20px}
+.chart-foot__col{flex:1;padding-right:8px}
+.chart-foot__col + .chart-foot__col{border-left:1px solid var(--color-border-subtle);padding-left:20px}
+.chart-foot__col span{display:flex;align-items:center;gap:4px;font:var(--body-sm-semibold);color:var(--color-text-secondary)}
+.chart-foot__col b{display:block;font:700 18px/26px Ubuntu;color:var(--color-text-primary);margin-top:4px}
+.chart-foot__col i{display:flex;align-items:center;gap:4px;font:var(--caption-lg);color:var(--color-text-secondary);font-style:normal;margin-top:4px}
+.chart-foot__col i svg{width:12px;height:12px;stroke:var(--color-status-success);fill:none;stroke-width:1.6}
+/* tooltip */
+.ctip{position:absolute;pointer-events:none;background:#fff;border-radius:var(--radius-4);box-shadow:0 4px 16px rgba(54,60,68,.16),0 1px 3px rgba(54,60,68,.1);padding:8px 12px;font:var(--caption-lg);color:var(--color-text-secondary);min-width:206px;transform:translate(-50%,-100%);opacity:0;transition:opacity .12s;z-index:5}
+.ctip.is-on{opacity:1}
+.ctip::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:1px}
+.ctip b{display:block;font:500 12px/18px Ubuntu;color:var(--color-text-primary);margin-bottom:2px}

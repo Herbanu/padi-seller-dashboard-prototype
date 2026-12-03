@@ -1,0 +1,37 @@
+
+/* ---------- Center ---------- */
+.center{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--color-bg-primary)}
+.tabsbar{display:flex;align-items:flex-start;padding:16px 0 0;background:var(--color-bg-primary);border-bottom:1px solid #F0F1F3}
+.tab{position:relative;display:flex;align-items:center;justify-content:center;gap:4px;min-width:158px;height:34.5px;padding:0 16px;border-bottom:2px solid var(--color-text-inactive);color:var(--color-text-inactive);font:500 16px/24px Ubuntu;transition:color .15s,border-color .15s}
+.tab--active{color:var(--color-brand);border-bottom-color:var(--color-brand)}
+.tab--grow{flex:1;justify-content:flex-start}
+.content{padding:24px;display:flex;flex-direction:column;gap:24px}
+.page-title{font:var(--h3);color:var(--color-text-primary);margin:0}
+.banner{position:relative;height:198px;overflow:hidden}
+.banner__track{display:flex;gap:12px;align-items:flex-start}
+.banner__img{flex:0 0 572px;height:180px;border-radius:var(--radius-8);overflow:hidden;background:#EEF2F7}
+.banner__img--2{flex:0 0 558px;height:170px;margin-top:5px}
+.banner__img img{width:100%;height:100%;object-fit:cover;object-position:left center}
+.banner__next{position:absolute;right:8px;top:78px;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.72);display:grid;place-items:center}
+.banner__next svg{width:12px;height:12px;stroke:var(--color-text-primary);fill:none;stroke-width:2}
+.banner__dots{display:flex;gap:4px;align-items:center;margin-top:6px}
+.banner__dots i{width:6px;height:6px;border-radius:50%;background:#99D3DE}
+.banner__dots i.is-active{width:12px;border-radius:6px;background:var(--color-brand)}
+/* Perlu tindakan */
+.action-head{font:var(--h6);color:var(--color-text-primary);margin:0 0 16px}
+.action-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.action-card{position:relative;display:flex;flex-direction:column;padding:16px;background:#fff;border:1px solid var(--color-border-primary);border-radius:var(--radius-8);text-align:left;transition:box-shadow .18s,transform .18s}
+.action-card:hover{box-shadow:var(--elevation-2);transform:translateY(-2px)}
+.action-card--primary{border-color:var(--color-status-info)}
+.action-card .ico{width:24px;height:24px;stroke:var(--color-icon-default);fill:none;stroke-width:1.6}
+.action-card--primary .ico{stroke:var(--color-status-info)}
+.action-card .nico.ico{color:var(--color-icon-default)}
+.action-card--primary .nico.ico{color:var(--color-status-info)}
+.action-card b{font:700 18px/26px Ubuntu;color:var(--color-text-primary);margin-top:4px}
+.action-card span{font:var(--caption-lg);color:var(--color-text-primary);margin-top:4px}
+.action-card__dot{position:absolute;top:12px;right:12px;width:8px;height:8px;border-radius:50%;background:#E23A2E;box-shadow:0 0 6px 2px rgba(226,58,46,.55),0 0 14px 6px rgba(226,58,46,.28)}
+.action-card__dot::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(226,58,46,.55);animation:dot-ping 2.2s cubic-bezier(0,0,.2,1) infinite}
+.action-card__dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;background:radial-gradient(circle,rgba(226,58,46,.5),rgba(226,58,46,0) 68%);animation:dot-halo 2.2s ease-in-out infinite}
+@keyframes dot-ping{0%{transform:scale(1);opacity:.9}70%{transform:scale(2.6);opacity:0}100%{transform:scale(2.6);opacity:0}}
+@keyframes dot-halo{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){.action-card__dot::before,.action-card__dot::after{animation:none}.action-card__dot::before{display:none}}
