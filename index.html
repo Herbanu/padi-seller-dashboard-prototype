@@ -499,7 +499,7 @@ a.nav-item{text-decoration:none;color:inherit}
 .pcard__name{font:500 14px/21px Ubuntu;color:var(--color-text-primary);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .pcard__stats{display:flex;align-items:center;gap:6px;margin-top:5px;font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
 .pcard__stats i{width:3px;height:3px;border-radius:50%;background:#C7CBD1}
-.pcard__foot{display:flex;align-items:baseline;gap:6px}
+.pcard__foot{display:flex;align-items:baseline;justify-content:flex-end;gap:6px;margin-top:2px;padding-top:8px;border-top:1px solid #E7E8E9}
 .pcard__foot span{font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
 .pcard__foot b{font:500 14px/21px Ubuntu;color:var(--color-text-primary)}
 /* sumber pengunjung */
@@ -875,11 +875,11 @@ a.nav-item{text-decoration:none;color:inherit}
 
 <script>
 const PRODUCTS=[
- {n:'Dispenser Air Multi-Fungsi AquaFlow HWD-4000',t:250,d:300,s:200,p:'Rp2.500.000',img:'img/prod1.png'},
- {n:'Dispenser Air Pintar AquaWave HWD-3000',t:214,d:268,s:1520,p:'Rp1.426.000',img:'img/prod2.png'},
- {n:'Dispenser Air Inovatif AquaTech HWD-3000',t:138,d:214,s:1210,p:'Rp1.198.000',img:'img/prod3.png'},
- {n:'Dispenser Air Compact AquaMini HWD-2000',t:97,d:156,s:880,p:'Rp842.000',img:'img/prod4.png'},
- {n:'Dispenser Air Premium AquaPro HWD-5000',t:61,d:92,s:540,p:'Rp523.000',img:'img/prod5.png'}
+ {n:'Dispenser Air Multi-Fungsi AquaFlow HWD-4000',t:250,d:300,s:200,p:'Rp2.500.000',img:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRUZGMkY2Ii8+CjxjaXJjbGUgY3g9IjQyIiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNDOUQxREIiLz4KPHBhdGggZD0iTTE4IDk0bDI2LTMwIDIwIDIzIDE1LTE3IDIzIDI0djhIMTh6IiBmaWxsPSIjQzlEMURCIi8+Cjwvc3ZnPg=='},
+ {n:'Dispenser Air Pintar AquaWave HWD-3000',t:214,d:268,s:1520,p:'Rp1.426.000',img:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRUZGMkY2Ii8+CjxjaXJjbGUgY3g9IjQyIiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNDOUQxREIiLz4KPHBhdGggZD0iTTE4IDk0bDI2LTMwIDIwIDIzIDE1LTE3IDIzIDI0djhIMTh6IiBmaWxsPSIjQzlEMURCIi8+Cjwvc3ZnPg=='},
+ {n:'Dispenser Air Inovatif AquaTech HWD-3000',t:138,d:214,s:1210,p:'Rp1.198.000',img:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRUZGMkY2Ii8+CjxjaXJjbGUgY3g9IjQyIiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNDOUQxREIiLz4KPHBhdGggZD0iTTE4IDk0bDI2LTMwIDIwIDIzIDE1LTE3IDIzIDI0djhIMTh6IiBmaWxsPSIjQzlEMURCIi8+Cjwvc3ZnPg=='},
+ {n:'Dispenser Air Compact AquaMini HWD-2000',t:97,d:156,s:880,p:'Rp842.000',img:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRUZGMkY2Ii8+CjxjaXJjbGUgY3g9IjQyIiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNDOUQxREIiLz4KPHBhdGggZD0iTTE4IDk0bDI2LTMwIDIwIDIzIDE1LTE3IDIzIDI0djhIMTh6IiBmaWxsPSIjQzlEMURCIi8+Cjwvc3ZnPg=='},
+ {n:'Dispenser Air Premium AquaPro HWD-5000',t:61,d:92,s:540,p:'Rp523.000',img:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRUZGMkY2Ii8+CjxjaXJjbGUgY3g9IjQyIiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNDOUQxREIiLz4KPHBhdGggZD0iTTE4IDk0bDI2LTMwIDIwIDIzIDE1LTE3IDIzIDI0djhIMTh6IiBmaWxsPSIjQzlEMURCIi8+Cjwvc3ZnPg=='}
 ];
 const SOURCES=[
  {n:'Telkom Indonesia',po:209,tr:58},
