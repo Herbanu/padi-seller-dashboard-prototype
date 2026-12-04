@@ -19,18 +19,18 @@
 
 /* ---------- Two analytic cards (Figma 52:12321 / 52:12399) ---------- */
 .dual{display:grid;grid-template-columns:1fr 1fr;gap:21px}
-.ac{display:flex;flex-direction:column;background:#fff;border:1px solid #EFF0F1;border-radius:var(--radius-8);overflow:hidden}
+.ac{display:flex;flex-direction:column;background:#fff;border:1px solid #D5D7D9;border-radius:var(--radius-8);overflow:hidden}
 .ac__head{position:relative;display:flex;align-items:flex-start;gap:16px;padding:16px;overflow:hidden}
-.ac__head--orange{background:linear-gradient(180deg,#F7931E 0%,#FFFFFF 100%);color:#CF7B18}
-.ac__head--blue{background:linear-gradient(180deg,#3366FF 0%,#FFFFFF 100%);color:#3366FF}
+.ac__head--orange{background:linear-gradient(180deg,#FFFFFF 0%,#FCECD3 100%);color:#CF7B18}
+.ac__head--blue{background:linear-gradient(180deg,#FFFFFF 0%,#D7E1FF 100%);color:#3366FF}
 .ac__head--blue::before,.ac__head--blue::after{background:#3366FF}
 .ac__head::before,.ac__head::after{content:"";position:absolute;border-radius:50%;background:#CF7B18;pointer-events:none}
-.ac__head::before{width:147px;height:147px;left:-50px;top:-68px;opacity:.07}
-.ac__head::after{width:85px;height:85px;left:-31px;top:-14px;opacity:.10}
-.ac__ico{position:relative;z-index:1;width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center}
-.ac__titles{position:relative;z-index:1;flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ac__head::before{width:147px;height:147px;left:-50px;top:-68px;opacity:.06}
+.ac__head::after{width:85px;height:85px;left:-31px;top:-14px;opacity:.09}
 .ac__titles h2{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0}
-.ac__titles p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ac__titles p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:2px 0 0}
+.ac__titles{position:relative;z-index:1;flex:1;min-width:0}
+.ac__ico{position:relative;z-index:1;width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center}
 .ac__more{position:relative;z-index:1;display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border:1px solid var(--color-border-primary);border-radius:var(--radius-4);background:#fff;font:500 12px/18px Ubuntu;color:var(--color-text-primary);white-space:nowrap}
 .ac__body{display:flex;flex-direction:column;gap:16px;padding:16px;max-height:428px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#D3D6DB transparent}
 .ac__body::-webkit-scrollbar{width:4px}
@@ -56,7 +56,7 @@
 .srow__bar i{display:block;height:100%;border-radius:99px;background:var(--color-status-info)}
 
 /* ---------- Info center Financing (Figma 52:12465) ---------- */
-.infocenter{position:relative;display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border-radius:var(--radius-8);overflow:hidden}
+.infocenter{position:relative;display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border:1px solid var(--color-border-subtle);border-radius:var(--radius-8);overflow:hidden}
 .infocenter__glow{position:absolute;left:-14px;top:-10px;width:124px;height:128px;border-radius:0 60% 60% 0;background:linear-gradient(120deg,#8CD1DE,#A8E2E9);opacity:.5}
 .infocenter__ico{position:relative;z-index:1;width:60px;height:60px;flex:0 0 60px;display:grid;place-items:center}
 .infocenter__body{position:relative;z-index:1;flex:1;min-width:0}
@@ -64,7 +64,7 @@
 .infocenter__body p{font:400 14px/21px Ubuntu;color:var(--color-text-secondary);margin:0}
 .infocenter__btn{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--radius-4);background:var(--color-brand);color:#fff;font:500 14px/21px Ubuntu;white-space:nowrap;transition:background .15s}
 .infocenter__btn:hover{background:#008D97}
-.bizrow{display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border-radius:var(--radius-8)}
+.bizrow{display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border:1px solid var(--color-border-subtle);border-radius:var(--radius-8)}
 .bizrow__ico{width:60px;height:60px;flex:0 0 60px;border-radius:var(--radius-8);overflow:hidden;border:1px solid var(--color-border-primary);background:#F6F9FC}
 .bizrow__ico img{width:100%;height:100%;object-fit:cover}
 .bizrow__body{flex:1;min-width:0}
