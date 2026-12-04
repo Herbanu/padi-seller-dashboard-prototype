@@ -1,56 +1,29 @@
-    <section class="card">
-      <div class="card__head card__head--blue">
-        <div class="card__icon">
-          <i class="nico ic-graph" style="width:24px;height:24px;flex:0 0 24px"></i>
+    <section class="dual">
+      <article class="ac">
+        <div class="ac__head ac__head--orange">
+          <div class="ac__ico"><i class="fx fx-bulkgraph" style="width:40px;height:40px"></i></div>
+          <div class="ac__titles">
+            <h2>Produk Terlaris</h2>
+            <p>Informasi produk yang sudah terjual dari toko</p>
+          </div>
+          <button class="ac__more">Selengkapnya
+            <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
+          </button>
         </div>
-        <div class="card__titles">
-          <h2>Performa Realtime</h2>
-          <p>Informasi produk yang sudah terjual dari toko</p>
-        </div>
-        <button class="btn-ghost">Selengkapnya
-          <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
-        </button>
-      </div>
-      <div class="rt-grid">
-        <div class="rt-col">
-          <div class="rt-col__head"><span class="n">1</span>Pendapatan Produk</div>
-          <div class="rt-list" id="rt-prod"></div>
-        </div>
-        <div class="rt-col rt-col--right">
-          <div class="rt-col__head"><span class="n">2</span>Sumber Pengunjung</div>
-          <div class="rt-src" id="rt-src"></div>
-        </div>
-      </div>
-    </section>
+        <div class="ac__body" id="prod-list"></div>
+      </article>
 
-    <section class="card">
-      <div class="card__head card__head--green">
-        <div class="card__icon">
-          <i class="nico ic-refresh-2" style="width:24px;height:24px;flex:0 0 24px"></i>
+      <article class="ac">
+        <div class="ac__head ac__head--blue">
+          <div class="ac__ico"><i class="fx fx-taguser" style="width:40px;height:40px"></i></div>
+          <div class="ac__titles">
+            <h2>Sumber Pengunjung</h2>
+            <p>Informasi asal pengunjung toko Anda</p>
+          </div>
+          <button class="ac__more">Selengkapnya
+            <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
+          </button>
         </div>
-        <div class="card__titles">
-          <h2>Repeat Order</h2>
-          <p>Daftar pembelian rutin yang dilakukan berulang oleh perusahaan</p>
-        </div>
-        <button class="btn-ghost">Selengkapnya
-          <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
-        </button>
-      </div>
-      <div class="ro-list" id="ro-list"></div>
-    </section>
-
-    <section class="card">
-      <div class="card__head card__head--orange">
-        <div class="card__icon">
-          <i class="nico ic-flash" style="width:24px;height:24px;flex:0 0 24px"></i>
-        </div>
-        <div class="card__titles">
-          <h2>Info Tender Kilat</h2>
-          <p>Daftar tender kilat yang bisa Anda ikuti</p>
-        </div>
-        <button class="btn-ghost">Selengkapnya
-          <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
-        </button>
-      </div>
-      <div id="tender-list"></div>
+        <div class="ac__body" id="src-list"></div>
+      </article>
     </section>

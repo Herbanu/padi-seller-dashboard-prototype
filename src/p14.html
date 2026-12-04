@@ -1,0 +1,73 @@
+
+/* ---------- Tabs (segmented, Figma 52:12168) ---------- */
+.tabsbar{display:flex;align-items:flex-start;gap:0;padding:0;background:#fff;border-bottom:0}
+.tab{position:relative;display:flex;align-items:center;justify-content:center;gap:4px;min-width:158px;height:40px;padding:0 16px;border:0;border-radius:0 8px 0 0;background:#F9FAFA;color:#8C9197;font:400 16px/24px Ubuntu;text-decoration:none;transition:background .15s,color .15s}
+.tab:hover{background:#F1F3F5}
+.tab--active,.tab--active:hover{background:var(--color-brand);color:#fff;font-weight:500}
+.tab--grow{flex:1;background:transparent;border-radius:0;pointer-events:none}
+.tab__badge{display:grid;place-items:center;min-width:16px;height:16px;padding:0 3px;border-radius:999px;background:#EE3124;color:#fff;font:400 12px/14px Ubuntu;font-style:normal}
+
+/* ---------- Tender Kilat banner (Figma 52:12224) ---------- */
+.tkilat{position:relative;display:flex;align-items:center;gap:16px;height:96px;padding:0 24px;border-radius:var(--radius-8);overflow:hidden;background:linear-gradient(180deg,#2D5BEE 0%,#1439A6 100%);color:#fff}
+.tkilat::before,.tkilat::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.13);pointer-events:none}
+.tkilat::before{width:147px;height:147px;left:-38px;top:-38px}
+.tkilat::after{width:85px;height:85px;left:-27px;top:-27px}
+.tkilat__num{position:relative;z-index:1;font:700 64px/48px Ubuntu;letter-spacing:-1px;min-width:37px}
+.tkilat__txt{position:relative;z-index:1;font:400 16px/24px Ubuntu}
+.tkilat__btn{position:relative;z-index:1;margin-left:auto;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 16px;border:1px solid #fff;border-radius:var(--radius-4);background:transparent;color:#fff;font:500 12px/18px Ubuntu;white-space:nowrap;text-decoration:none;transition:background .15s}
+.tkilat__btn:hover{background:rgba(255,255,255,.14)}
+
+/* ---------- Two analytic cards (Figma 52:12321 / 52:12399) ---------- */
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:21px}
+.ac{display:flex;flex-direction:column;background:#fff;border:1px solid #EFF0F1;border-radius:var(--radius-8);overflow:hidden}
+.ac__head{position:relative;display:flex;align-items:flex-start;gap:16px;padding:16px;overflow:hidden}
+.ac__head--orange{background:linear-gradient(180deg,#F7931E 0%,#FFFFFF 100%);color:#CF7B18}
+.ac__head--blue{background:linear-gradient(180deg,#3366FF 0%,#FFFFFF 100%);color:#3366FF}
+.ac__head--blue::before,.ac__head--blue::after{background:#3366FF}
+.ac__head::before,.ac__head::after{content:"";position:absolute;border-radius:50%;background:#CF7B18;pointer-events:none}
+.ac__head::before{width:147px;height:147px;left:-50px;top:-68px;opacity:.07}
+.ac__head::after{width:85px;height:85px;left:-31px;top:-14px;opacity:.10}
+.ac__ico{position:relative;z-index:1;width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center}
+.ac__titles{position:relative;z-index:1;flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ac__titles h2{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0}
+.ac__titles p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ac__more{position:relative;z-index:1;display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border:1px solid var(--color-border-primary);border-radius:var(--radius-4);background:#fff;font:500 12px/18px Ubuntu;color:var(--color-text-primary);white-space:nowrap}
+.ac__body{display:flex;flex-direction:column;gap:16px;padding:16px;max-height:428px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#D3D6DB transparent}
+.ac__body::-webkit-scrollbar{width:4px}
+.ac__body::-webkit-scrollbar-thumb{background:#E7E8E9;border-radius:99px}
+/* produk terlaris */
+.pcard{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:var(--radius-8);transition:background .15s}
+.pcard:hover{background:var(--color-bg-secondary)}
+.pcard__top{display:flex;align-items:flex-start;gap:12px}
+.pcard__thumb{width:40px;height:40px;flex:0 0 40px;border-radius:var(--radius-4);overflow:hidden;background:#F4F6F9}
+.pcard__thumb img{width:100%;height:100%;object-fit:cover}
+.pcard__name{font:500 14px/21px Ubuntu;color:var(--color-text-primary);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pcard__stats{display:flex;align-items:center;gap:6px;margin-top:5px;font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.pcard__stats i{width:3px;height:3px;border-radius:50%;background:#C7CBD1}
+.pcard__foot{display:flex;align-items:baseline;gap:6px}
+.pcard__foot span{font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.pcard__foot b{font:500 14px/21px Ubuntu;color:var(--color-text-primary)}
+/* sumber pengunjung */
+.srow{display:flex;flex-direction:column;gap:4px}
+.srow__top{display:flex;align-items:baseline;gap:8px;font:400 14px/21px Ubuntu;color:var(--color-text-primary)}
+.srow__top .po{margin-left:auto;font-weight:500}
+.srow__top .tr{width:77px;text-align:left;color:var(--color-text-primary)}
+.srow__bar{height:8px;border-radius:99px;background:#E7E8E9;overflow:hidden;margin-top:4px}
+.srow__bar i{display:block;height:100%;border-radius:99px;background:var(--color-status-info)}
+
+/* ---------- Info center Financing (Figma 52:12465) ---------- */
+.infocenter{position:relative;display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border-radius:var(--radius-8);overflow:hidden}
+.infocenter__glow{position:absolute;left:-14px;top:-10px;width:124px;height:128px;border-radius:0 60% 60% 0;background:linear-gradient(120deg,#8CD1DE,#A8E2E9);opacity:.5}
+.infocenter__ico{position:relative;z-index:1;width:60px;height:60px;flex:0 0 60px;display:grid;place-items:center}
+.infocenter__body{position:relative;z-index:1;flex:1;min-width:0}
+.infocenter__body h3{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0 0 4px}
+.infocenter__body p{font:400 14px/21px Ubuntu;color:var(--color-text-secondary);margin:0}
+.infocenter__btn{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--radius-4);background:var(--color-brand);color:#fff;font:500 14px/21px Ubuntu;white-space:nowrap;transition:background .15s}
+.infocenter__btn:hover{background:#008D97}
+.bizrow{display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border-radius:var(--radius-8)}
+.bizrow__ico{width:60px;height:60px;flex:0 0 60px;border-radius:var(--radius-8);overflow:hidden;border:1px solid var(--color-border-primary);background:#F6F9FC}
+.bizrow__ico img{width:100%;height:100%;object-fit:cover}
+.bizrow__body{flex:1;min-width:0}
+.bizrow__body h3{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0 0 4px}
+.bizrow__body p{font:400 14px/21px Ubuntu;color:var(--color-text-secondary);margin:0}
+.bizrow__chev{color:var(--color-icon-default)}

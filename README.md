@@ -22,3 +22,16 @@ python3 build.py             # gabung partial -> ../index.html
 - **Panel Info Penting** dibatasi tinggi 410px (≈ 2.5 kartu) dengan scroll sendiri supaya section "Promo Makin Untung Hari Ini" tidak terpotong.
 - **Panel kanan** tidak sticky; disembunyikan pada viewport ≤ 1400px.
 - **Perlu Tindakan Segera** memakai titik merah berdenyut (animasi 2.2s, otomatis nonaktif saat `prefers-reduced-motion: reduce`).
+
+## Halaman
+
+| File | Isi |
+|---|---|
+| `index.html` | Dashboard **Performa Toko** — tab Performa Toko/Financing, banner, Perlu Tindakan Segera, Tender Kilat (biru), Grafik Penjualan, Produk Terlaris, Sumber Pengunjung, Repeat Order, Info Tender Kilat, Pusat Informasi Financing |
+| `financing.html` | Halaman **Financing** — tab aktif Financing, Informasi Tagihan (3 kartu, kartu pertama teal gradient), Transaksi yang dapat diajukan (PO Financing & Invoice Financing), Evaluasi Pengajuan (2 tabel), Rekomendasi Penyedia Pinjaman (4 logo) |
+
+Navigasi antar halaman lewat tab: tab **Financing** di `index.html` → `financing.html`, tab **Performa Toko** di `financing.html` → `index.html`.
+
+## Sumber desain
+- Dashboard: node `35:7678`
+- Financing: node `52:9450`

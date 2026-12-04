@@ -1,8 +1,8 @@
 <main class="center">
   <div class="tabsbar">
-    <button class="tab tab--active">Performa Toko</button>
-    <button class="tab">Financing</button>
-    <button class="tab tab--grow"></button>
+    <button class="tab tab--active" data-tab="performa">Performa Toko<i class="tab__badge">1</i></button>
+    <a class="tab" href="financing.html">Financing<i class="tab__badge">1</i></a>
+    <span class="tab tab--grow" aria-hidden="true"></span>
   </div>
 
   <div class="content">
@@ -16,20 +16,20 @@
       <button class="banner__next" aria-label="Banner berikutnya">
         <svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
+      <div class="banner__dots"><i></i><i></i><i class="is-active"></i></div>
     </div>
-    <div class="banner__dots"><i></i><i></i><i class="is-active"></i></div>
 
-    <section>
+    <section class="actions">
       <h2 class="action-head">Perlu Tindakan Segera</h2>
       <div class="action-grid">
         <button class="action-card action-card--primary">
           <span class="action-card__dot"></span>
           <i class="nico ic-box-add ico" style="width:24px;height:24px;flex:0 0 24px"></i>
-          <b>5</b><span>Pesanan<br/>Baru</span>
+          <b>5</b><span>Pesanan Baru</span>
         </button>
         <button class="action-card">
           <i class="nico ic-truck-send ico" style="width:24px;height:24px;flex:0 0 24px"></i>
-          <b>0</b><span>Perlu<br/>Dikirim</span>
+          <b>0</b><span>Perlu Dikirim</span>
         </button>
         <button class="action-card">
           <i class="nico ic-receipt-text ico" style="width:24px;height:24px;flex:0 0 24px"></i>
@@ -38,12 +38,20 @@
         <button class="action-card action-card--primary">
           <span class="action-card__dot"></span>
           <i class="nico ic-box-tick ico" style="width:24px;height:24px;flex:0 0 24px"></i>
-          <b>3</b><span>Kirim<br/>Tagihan</span>
+          <b>3</b><span>Kirim Tagihan</span>
         </button>
         <button class="action-card action-card--primary">
           <span class="action-card__dot"></span>
           <i class="nico ic-empty-wallet-tick ico" style="width:24px;height:24px;flex:0 0 24px"></i>
-          <b>5</b><span>Menunggu<br/>Pembayaran</span>
+          <b>5</b><span>Menunggu Pembayaran</span>
         </button>
       </div>
+    </section>
+
+    <section class="tkilat">
+      <span class="tkilat__num">7</span>
+      <span class="tkilat__txt">Tender Kilat siap diikuti</span>
+      <a class="tkilat__btn" href="#tender">Selengkapnya
+        <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
+      </a>
     </section>

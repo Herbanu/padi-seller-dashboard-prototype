@@ -1,0 +1,67 @@
+
+/* ---- Financing cards shell ---- */
+.fcard{background:#fff;border-radius:var(--radius-8);padding:16px;display:flex;flex-direction:column;gap:16px}
+.fcard__head h3{font:700 18px/26px Ubuntu;color:var(--color-text-primary);margin:0}
+.fcard__head p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:0;max-width:673px}
+.fin-page-title{font:700 22px/34px Ubuntu;color:var(--color-text-primary);margin:0}
+
+/* ---- Financing page: tabs on this page ---- */
+.tab--active{background:var(--color-brand);color:#fff;font-weight:500}
+
+/* ---- invoice info cards ---- */
+.inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.inv{display:flex;flex-direction:column;height:156px;padding:16px;border-radius:var(--radius-8);border:1px solid #EFF0F1;background:#fff}
+.inv--feature{background:linear-gradient(135deg,#0092AC 0%,#29BBD4 100%);border-color:transparent}
+.inv__top{display:flex;align-items:flex-start;gap:8px;font:400 14px/21px Ubuntu;color:var(--color-text-secondary)}
+.inv--feature .inv__top{color:#fff}
+.inv__top .ic{width:16px;height:16px;flex:0 0 16px;margin-top:2px;color:var(--color-text-inactive)}
+.inv--feature .inv__top .ic{color:rgba(255,255,255,.9)}
+.inv__top small{display:block;font:400 10px/15px Ubuntu;color:var(--color-text-placeholder);margin-top:2px}
+.inv--feature .inv__top small{color:rgba(255,255,255,.8)}
+.inv__value{font:700 20px/28px Ubuntu;color:var(--color-text-primary);margin-top:7px}
+.inv--feature .inv__value{color:#fff}
+.inv__div{height:1px;background:var(--color-border-subtle);margin:12px 0 11px}
+.inv--feature .inv__div{background:#1A9DB4}
+.inv__foot{display:flex;flex-direction:column;gap:1px}
+.inv__foot span{font:400 14px/21px Ubuntu;color:var(--color-text-secondary)}
+.inv--feature .inv__foot span{color:#fff}
+.inv__foot b{font:700 14px/21px Ubuntu;color:var(--color-text-primary)}
+.inv--feature .inv__foot b{color:#fff}
+.inv__foot b.is-danger{color:var(--color-status-error)}
+
+/* ---- two financing columns ---- */
+.fin-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fcol{display:flex;flex-direction:column;padding:16px;border:1px solid #EFF0F1;border-radius:var(--radius-8);background:#fff}
+.fcol__head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.fcol__ico{width:20px;height:20px;flex:0 0 20px;display:grid;place-items:center;color:var(--color-icon-default)}
+.fcol__titles b{display:block;font:700 14px/21px Ubuntu;color:var(--color-text-primary)}
+.fcol__titles span{font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.fit{margin-bottom:18px}
+.fit__row{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.fit__row span{font:400 12px/18px Ubuntu;color:var(--color-text-inactive)}
+.fit__row b{font:500 12px/18px Ubuntu;color:var(--color-text-primary)}
+.fit__name{font:700 12px/18px Ubuntu;color:var(--color-text-primary)}
+.fcol__foot{margin-top:auto}
+.fcol__empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:16px 0 8px}
+.fcol__empty .ico{color:var(--color-status-info)}
+.fcol__empty p{font:400 12px/18px Ubuntu;color:var(--color-text-primary);margin:0;max-width:220px}
+.btn-line{display:flex;align-items:center;justify-content:center;gap:8px;height:36px;width:100%;border:1px solid var(--color-brand);border-radius:var(--radius-4);background:#fff;color:var(--color-brand);font:500 12px/18px Ubuntu;text-decoration:none;transition:background .15s}
+.btn-line:hover{background:#F1FAFB}
+
+/* ---- evaluasi tables ---- */
+.sub-block + .sub-block{margin-top:24px}
+.sub-block__head h4{font:700 14px/21px Ubuntu;color:var(--color-text-primary);margin:0}
+.sub-block__head p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:2px 0 12px}
+.eval{width:100%;border-collapse:separate;border-spacing:0}
+.eval th{font:500 14px/21px Ubuntu;color:var(--color-text-primary);text-align:left;padding:16px 16px;background:#F9FAFA;white-space:nowrap}
+.eval th:first-child{border-radius:8px 0 0 8px}
+.eval th:last-child{border-radius:0 8px 8px 0;text-align:right}
+.eval td{font:500 14px/21px Ubuntu;color:var(--color-text-primary);padding:16px;border-bottom:1px solid #F0F1F3}
+.eval td:last-child{text-align:right;font-weight:400}
+.eval tr:last-child td{border-bottom:0}
+
+/* ---- rekomendasi ---- */
+.rec-row{display:flex;gap:16px;flex-wrap:wrap}
+.rec{width:138px;height:85px;flex:0 0 138px;border-radius:10px;background:#F6F9FC;display:grid;place-items:center;border:1px solid transparent;transition:border-color .15s}
+.rec:hover{border-color:var(--color-brand)}
+.rec img{width:70px;height:35px;object-fit:contain}
