@@ -87,7 +87,7 @@ img{display:block;max-width:100%}
 
 /* ---------- Layout ---------- */
 .main{display:flex;flex:1;align-items:flex-start;min-height:0}
-.sidebar{width:280px;flex:0 0 280px;background:var(--color-bg-primary);align-self:flex-start;border-right:1px solid #F0F1F3;
+.sidebar{width:304px;flex:0 0 304px;background:var(--color-bg-primary);align-self:flex-start;border-right:1px solid #F0F1F3;
   position:sticky;top:73px;height:calc(100vh - 73px);overflow-y:auto;overscroll-behavior:contain;
   scrollbar-width:thin;scrollbar-color:#D3D6DB transparent}
 .sidebar::-webkit-scrollbar{width:6px}
@@ -106,9 +106,9 @@ img{display:block;max-width:100%}
 .sb-act:hover{background:#F1F3F7}
 
 .sb-profile__acts svg{width:20px;height:20px;stroke:var(--color-icon-default);fill:none;stroke-width:1.6}
-.tile-kepatuhan{display:flex;align-items:center;gap:4px;padding:8px 12px;margin-top:12px;border:1px solid #BE885A;border-radius:var(--radius-4);background:#fff}
-.tile-kepatuhan span{font:var(--caption-sm);color:var(--color-text-inactive)}
-.tile-kepatuhan .lvl{margin-left:auto;display:flex;align-items:center;gap:4px}
+.tile-kepatuhan{display:flex;align-items:center;gap:6px;padding:8px 10px;margin-top:12px;white-space:nowrap;border:1px solid #BE885A;border-radius:var(--radius-4);background:#fff}
+.tile-kepatuhan span{font:var(--caption-sm);flex:0 0 auto;color:var(--color-text-inactive)}
+.tile-kepatuhan .lvl{margin-left:auto;display:flex;align-items:center;gap:4px;flex:0 0 auto}
 .tile-kepatuhan .lvl b{font:500 12px/18px Ubuntu;color:var(--color-text-primary)}
 .tile-kepatuhan svg{width:22px;height:22px}
 .tile-kepatuhan .lvl__badge{width:22px;height:22px;flex:0 0 22px;display:block}
@@ -474,10 +474,10 @@ img{display:block;max-width:100%}
 .ac__head{position:relative;display:flex;align-items:flex-start;gap:16px;padding:16px;overflow:hidden}
 .ac__head--orange{background:linear-gradient(180deg,#FFFFFF 0%,#FCECD3 100%);color:#CF7B18}
 .ac__head--blue{background:linear-gradient(180deg,#FFFFFF 0%,#D7E1FF 100%);color:#3366FF}
-.ac__head--blue::before,.ac__head--blue::after{background:#3366FF}
 .ac__head::before,.ac__head::after{content:"";position:absolute;border-radius:50%;background:#CF7B18;pointer-events:none}
 .ac__head::before{width:147px;height:147px;left:-50px;top:-68px;opacity:.06}
 .ac__head::after{width:85px;height:85px;left:-31px;top:-14px;opacity:.09}
+.ac__head--blue::before,.ac__head--blue::after{background:#3366FF}
 .ac__titles h2{font:700 16px/24px Ubuntu;color:var(--color-text-primary);margin:0}
 .ac__titles p{font:400 12px/18px Ubuntu;color:var(--color-text-secondary);margin:2px 0 0}
 .ac__titles{position:relative;z-index:1;flex:1;min-width:0}
@@ -556,7 +556,6 @@ img{display:block;max-width:100%}
       <button class="btn-outline">
         <i class="fx fx-hdrleft" style="width:16px;height:16px"></i>
         Belanja sebagai Pembeli
-        <i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i>
       </button>
       <button class="iconbtn" aria-label="Notifikasi">
         <i class="nico ic-std-notification" style="width:24px;height:24px;flex:0 0 24px"></i>
@@ -590,7 +589,7 @@ img{display:block;max-width:100%}
     </div>
     <div class="sb-saldo">
       <span>Saldo Pendapatan:</span>
-      <div class="amt"><b>Rp2.000.000.000</b><i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px;transform:rotate(90deg)"></i></div>
+      <div class="amt"><b>Rp2.000.000.000</b><i class="nico ic-std-arrow-right" style="width:16px;height:16px;flex:0 0 16px"></i></div>
     </div>
   </div>
   <nav class="nav">
