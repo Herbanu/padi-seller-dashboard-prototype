@@ -36,7 +36,15 @@ for page, parts in PAGES.items():
     out += '\n' + ''.join(read(s) for s in SCRIPTS[page])
     out += '\n</div><!-- /shell -->\n</body>\n</html>\n'
     out, n = re.subn(r'(src|href)="((?:img|icons)/[^"]+)"', inline, out)
+    def inline_css(m):
+        path = m.group(1)
+        full = B + path
+        if not os.path.exists(full):
+            return m.group(0)
+        b64 = base64.b64encode(open(full, 'rb').read()).decode()
+        return f'url("data:image/svg+xml;base64,{b64}")'
+    out, n2 = re.subn(r'url\("((?:icons|img)/[^"]+)"\)', inline_css, out)
     with open(B + page, 'w') as fh:
         fh.write(out)
     missing = re.findall(r'(?:src|href)="((?:img|icons)/[^"]+)"', out)
-    print(page, 'inlined', n, 'missing', missing, 'size', round(len(out) / 1024), 'KB')
+    print(page, 'inlined', n, '+css', n2, 'missing', missing, 'size', round(len(out) / 1024), 'KB')

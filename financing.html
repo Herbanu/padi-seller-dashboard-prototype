@@ -136,7 +136,10 @@ img{display:block;max-width:100%}
 
 /* ---------- Center ---------- */
 .center{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--color-bg-page)}
-.content{padding:24px;display:flex;flex-direction:column;gap:24px}
+.content{padding:24px;display:flex;flex-direction:column;gap:24px;position:relative}
+.hero-accent{position:absolute;left:0;top:0;width:422px;height:247px;opacity:.34;pointer-events:none;
+  background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjIiIGhlaWdodD0iMjQ3IiB2aWV3Qm94PSIwIDAgNDIyIDI0NyIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSItMjUiIHkxPSItMTUiIHgyPSI1MTUiIHkyPSIzMDQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNERCM0M1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzk5RDNERSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHBhdGggZD0iTTQyMi4xMjQgMjQzLjQwOEMzNzQuNjI0IDI1Ni40NCAzMzMuMzQ2IDI0Mi4xMTUgMjk1LjI2NiAxMTkuOTA1QzIzNy45MTYgLTY0LjA0NzggOTEuNjczOCAxNDkuOTgxIDAgMEw0MjIuMTI0IDBMNDIyLjEyNCAyNDMuNDA4WiIgZmlsbD0idXJsKCNnKSIvPgo8L3N2Zz4K") no-repeat top left/422px 247px;z-index:0}
+.content > *:not(.hero-accent){position:relative;z-index:1}
 .page-title{font:var(--h3);color:var(--color-text-primary);margin:0}
 .banner{position:relative;height:168px;overflow:hidden;border-radius:var(--radius-8)}
 .banner__track{display:flex;gap:12px;align-items:flex-start;height:100%}
@@ -536,7 +539,7 @@ img{display:block;max-width:100%}
 .inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .inv{display:flex;flex-direction:column;height:156px;padding:16px;border-radius:var(--radius-8);border:1px solid #DEE3ED;background:#fff}
 .inv--feature{background:linear-gradient(135deg,#0092AC 0%,#29BBD4 100%);border-color:transparent}
-.inv__top{display:flex;align-items:flex-start;gap:8px;font:400 14px/21px Ubuntu;color:var(--color-text-secondary)}
+.inv__top{display:flex;align-items:flex-start;gap:0;font:400 14px/21px Ubuntu;color:var(--color-text-secondary)}
 .inv--feature .inv__top{color:#fff}
 .inv__top .ic{width:16px;height:16px;flex:0 0 16px;margin-top:2px;color:var(--color-text-inactive)}
 .inv--feature .inv__top .ic{color:rgba(255,255,255,.9)}
@@ -544,8 +547,8 @@ img{display:block;max-width:100%}
 .inv--feature .inv__top small{color:rgba(255,255,255,.8)}
 .inv__value{font:700 20px/28px Ubuntu;color:var(--color-text-primary);margin-top:7px}
 .inv--feature .inv__value{color:#fff}
-.inv__div{height:1px;background:var(--color-border-subtle);margin:12px 0 11px}
-.inv--feature .inv__div{background:#1A9DB4}
+.inv__div{flex:0 0 1px;height:1px;background:var(--color-border-subtle);margin:12px 0 11px}
+.inv--feature .inv__div{background:rgba(255,255,255,.45)}
 .inv__foot{display:flex;flex-direction:column;gap:1px}
 .inv__foot span{font:400 14px/21px Ubuntu;color:var(--color-text-secondary)}
 .inv--feature .inv__foot span{color:#fff}
@@ -705,6 +708,7 @@ img{display:block;max-width:100%}
   </div>
 
   <div class="content">
+    <div class="hero-accent" aria-hidden="true"></div>
     <h1 class="fin-page-title">Financing</h1>
 
     <section class="fcard">
@@ -715,7 +719,6 @@ img{display:block;max-width:100%}
       <div class="inv-grid">
         <article class="inv inv--feature">
           <div class="inv__top">
-            <i class="fx fx-finreceipt" style="width:20px;height:20px;flex:0 0 20px;margin-top:1px"></i>
             <div>Transaksi yang Telah Diajukan</div>
           </div>
           <div class="inv__value">Rp200.000.000</div>
@@ -724,7 +727,6 @@ img{display:block;max-width:100%}
         </article>
         <article class="inv">
           <div class="inv__top">
-            <i class="fx fx-finreceipt" style="width:20px;height:20px;flex:0 0 20px;margin-top:1px"></i>
             <div>Tagihan PO Financing</div>
           </div>
           <div class="inv__value">Rp15.000.000</div>
@@ -733,7 +735,6 @@ img{display:block;max-width:100%}
         </article>
         <article class="inv">
           <div class="inv__top">
-            <i class="fx fx-finreceipt" style="width:20px;height:20px;flex:0 0 20px;margin-top:1px"></i>
             <div>Tagihan PO Financing</div>
           </div>
           <div class="inv__value">Rp15.000.000</div>

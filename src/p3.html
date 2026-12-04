@@ -1,7 +1,10 @@
 
 /* ---------- Center ---------- */
 .center{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--color-bg-page)}
-.content{padding:24px;display:flex;flex-direction:column;gap:24px}
+.content{padding:24px;display:flex;flex-direction:column;gap:24px;position:relative}
+.hero-accent{position:absolute;left:0;top:0;width:422px;height:247px;opacity:.34;pointer-events:none;
+  background:url("icons/accent-hero.svg") no-repeat top left/422px 247px;z-index:0}
+.content > *:not(.hero-accent){position:relative;z-index:1}
 .page-title{font:var(--h3);color:var(--color-text-primary);margin:0}
 .banner{position:relative;height:168px;overflow:hidden;border-radius:var(--radius-8)}
 .banner__track{display:flex;gap:12px;align-items:flex-start;height:100%}
