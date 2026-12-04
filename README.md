@@ -35,3 +35,5 @@ Navigasi antar halaman lewat tab: tab **Financing** di `index.html` → `financi
 ## Sumber desain
 - Dashboard: node `35:7678`
 - Financing: node `52:9450`
+
+Preview: `preview-dashboard.png`, `preview-financing.png`.
